@@ -1,0 +1,463 @@
+{
+  "laboratoriya_haqida": {
+    "nomi": "Salomatlik Plus Laboratoriyasi",
+    "manzil": "Toshkent shahri, Chilonzor tumani, Bunyodkor ko'chasi 42-uy",
+    "telefon": "+998 90 123 45 67",
+    "qo'shimcha_telefon": "+998 71 234 56 78",
+    "telegram_kanal": "@salomatlik_plus_lab",
+    "ish_vaqti": {
+      "dushanba_shanba": "07:00 - 20:00",
+      "yakshanba": "08:00 - 15:00"
+    },
+    "mo'ljal": "Chilonzor metro bekatidan 200 metr, Makro supermarket yonida"
+  },
+  "qon_tahlillari": [
+    {
+      "nomi": "Umumiy qon tahlili (OAK)",
+      "narxi": "40 000 so'm",
+      "tayyorgarlik": "Ertalab och qoringa topshirilishi kerak.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Qondagi qand miqdori (Glyukoza)",
+      "narxi": "35 000 so'm",
+      "tayyorgarlik": "Ertalab kamida 8 soatlik ochlikdan keyin topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Glikozilangan gemoglobin (HbA1c)",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Lipid profili (Xolesterin, triglitserid, LPNP, LPVP)",
+      "narxi": "120 000 so'm",
+      "tayyorgarlik": "12 soat ochlikdan keyin, ertalab topshirish kerak.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Umumiy oqsil",
+      "narxi": "30 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Bilirubin (umumiy va to'g'ridan-to'g'ri)",
+      "narxi": "45 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Kreatinin",
+      "narxi": "35 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Mochevina (Urea)",
+      "narxi": "35 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "ALT va AST (jigar fermentlari)",
+      "narxi": "55 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Qon ivish ko'rsatkichlari (Koagulogramma)",
+      "narxi": "95 000 so'm",
+      "tayyorgarlik": "Och qoringa, dori qabul qilmaslik kerak.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Qon guruhi va Rezus faktor",
+      "narxi": "60 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Eritrotsitlar cho'kish tezligi (ECHT)",
+      "narxi": "20 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "C-reaktiv oqsil (CRP)",
+      "narxi": "55 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Ferritin (temir zaxirasi)",
+      "narxi": "70 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Vitamin D (25-OH)",
+      "narxi": "120 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Vitamin B12",
+      "narxi": "95 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Foliy kislota (B9)",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    }
+  ],
+  "gormon_tahlillari": [
+    {
+      "nomi": "TTG (Qalqonsimon bez gormoni)",
+      "narxi": "75 000 so'm",
+      "tayyorgarlik": "Ertalab och qoringa, 8:00-10:00 orasida topshirish kerak.",
+      "muddat": "1-2 kun"
+    },
+    {
+      "nomi": "T3 erkin",
+      "narxi": "70 000 so'm",
+      "tayyorgarlik": "Ertalab och qoringa topshiriladi.",
+      "muddat": "1-2 kun"
+    },
+    {
+      "nomi": "T4 erkin",
+      "narxi": "70 000 so'm",
+      "tayyorgarlik": "Ertalab och qoringa topshiriladi.",
+      "muddat": "1-2 kun"
+    },
+    {
+      "nomi": "Insulin",
+      "narxi": "90 000 so'm",
+      "tayyorgarlik": "12 soat ochlikdan keyin topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Kortizol",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Ertalab 7:00-9:00 orasida topshirish kerak.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Prolaktin",
+      "narxi": "80 000 so'm",
+      "tayyorgarlik": "Ertalab uyqudan turgandan 2-3 soat keyin.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Testosteron (umumiy)",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Ertalab och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Estradiol",
+      "narxi": "80 000 so'm",
+      "tayyorgarlik": "Hayz siklining 2-5 kunida topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Progesteron",
+      "narxi": "80 000 so'm",
+      "tayyorgarlik": "Hayz siklining 21-23 kunida topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "FSG (Follikul stimullovchi gormon)",
+      "narxi": "75 000 so'm",
+      "tayyorgarlik": "Hayz siklining 2-5 kunida topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "LG (Lyuteinlovchi gormon)",
+      "narxi": "75 000 so'm",
+      "tayyorgarlik": "Hayz siklining 2-5 kunida topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "HCG (Homiladorlik testi - qon)",
+      "narxi": "70 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    }
+  ],
+  "infektsiya_tahlillari": [
+    {
+      "nomi": "Gepatit B (HBsAg)",
+      "narxi": "65 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Gepatit C (Anti-HCV)",
+      "narxi": "65 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "OIV (HIV) testi",
+      "narxi": "70 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "1-2 kun"
+    },
+    {
+      "nomi": "Sifilis (RPR/RW)",
+      "narxi": "50 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Helicobacter pylori (IgG antitanalar)",
+      "narxi": "75 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "1-2 kun"
+    },
+    {
+      "nomi": "Toksoplazmoz (IgG/IgM)",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Sitomegalovirus (IgG/IgM)",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "TORCH infektsiyalari kompleks",
+      "narxi": "280 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2-3 kun"
+    }
+  ],
+  "siydik_tahlillari": [
+    {
+      "nomi": "Umumiy siydik tahlili (OAM)",
+      "narxi": "30 000 so'm",
+      "tayyorgarlik": "Ertalabki o'rta porsiya siydik yig'iladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Siydik ekish (bakposev)",
+      "narxi": "90 000 so'm",
+      "tayyorgarlik": "Steril idishga ertalabki siydik yig'iladi.",
+      "muddat": "3-5 kun"
+    },
+    {
+      "nomi": "Nechiporenko bo'yicha siydik",
+      "narxi": "35 000 so'm",
+      "tayyorgarlik": "Ertalabki o'rta porsiya siydik yig'iladi.",
+      "muddat": "1 kun"
+    },
+    {
+      "nomi": "Zimnitskiy sinami",
+      "narxi": "45 000 so'm",
+      "tayyorgarlik": "Kunlik siydikni 8 ta idishga yig'ish.",
+      "muddat": "1 kun"
+    }
+  ],
+  "allergiya_tahlillari": [
+    {
+      "nomi": "Umumiy IgE",
+      "narxi": "80 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "Oziq-ovqat allergenlari paneli (20 ta)",
+      "narxi": "350 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "3-5 kun"
+    },
+    {
+      "nomi": "Nafas yo'llari allergenlari paneli",
+      "narxi": "320 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "3-5 kun"
+    },
+    {
+      "nomi": "Alohida allergen testi (1 ta)",
+      "narxi": "55 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2-3 kun"
+    }
+  ],
+  "onkomarkerlar": [
+    {
+      "nomi": "PSA (Prostata uchun)",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Och qoringa, jinsiy aloqadan 2 kun keyin.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "CA-125 (Tuxumdon uchun)",
+      "narxi": "90 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "CA 19-9 (Oshqozon osti bezi)",
+      "narxi": "90 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "CEA/REA (Umumiy onkomarker)",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "AFP (Jigar, homiladorlik)",
+      "narxi": "80 000 so'm",
+      "tayyorgarlik": "Och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    }
+  ],
+  "rentgen_xizmatlari": [
+    {
+      "nomi": "Ko'krak qafasi rentgenografiyasi",
+      "narxi": "80 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "Bel-dumg'aza rentgeni",
+      "narxi": "90 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "Bo'yin umurtqasi rentgeni",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "Ko'krak umurtqasi rentgeni",
+      "narxi": "85 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "Burun bo'shlig'i rentgeni",
+      "narxi": "75 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "Oyoq-qo'l suyaklari rentgeni",
+      "narxi": "70 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "Panoramik tish rentgeni (OPG)",
+      "narxi": "100 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "15 daqiqa"
+    }
+  ],
+  "uzi_xizmatlari": [
+    {
+      "nomi": "UZI - Qorin bo'shlig'i (to'liq)",
+      "narxi": "120 000 so'm",
+      "tayyorgarlik": "Ertalab och qoringa, bir kun oldin gaz hosil qiluvchi ovqat yemang.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "UZI - Qalqonsimon bez",
+      "narxi": "80 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "20 daqiqa"
+    },
+    {
+      "nomi": "UZI - Buyrak va siydik pufagi",
+      "narxi": "100 000 so'm",
+      "tayyorgarlik": "Tekshiruvdan 1 soat oldin 1 litr suv ichish kerak.",
+      "muddat": "20 daqiqa"
+    },
+    {
+      "nomi": "UZI - Sut bezlari",
+      "narxi": "90 000 so'm",
+      "tayyorgarlik": "Hayz siklining 5-12 kunlarida topshirish tavsiya etiladi.",
+      "muddat": "20 daqiqa"
+    },
+    {
+      "nomi": "UZI - Ginekologik (transabdominal)",
+      "narxi": "100 000 so'm",
+      "tayyorgarlik": "Siydik pufagi to'lgan holda kelish kerak.",
+      "muddat": "20 daqiqa"
+    },
+    {
+      "nomi": "UZI - Prostata (TRUS)",
+      "narxi": "110 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik bo'yicha shifokor bilan maslahatlashing.",
+      "muddat": "20 daqiqa"
+    },
+    {
+      "nomi": "UZI - Yurak (EXOKG)",
+      "narxi": "150 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "UZI - Homiladorlik (1-trimester)",
+      "narxi": "130 000 so'm",
+      "tayyorgarlik": "Siydik pufagi to'lgan holda kelish kerak.",
+      "muddat": "30 daqiqa"
+    },
+    {
+      "nomi": "UZI - Homiladorlik (2-3 trimester)",
+      "narxi": "150 000 so'm",
+      "tayyorgarlik": "Maxsus tayyorgarlik talab etilmaydi.",
+      "muddat": "30 daqiqa"
+    }
+  ],
+  "kompleks_paketlar": [
+    {
+      "nomi": "💎 Check-Up Asosiy (erkaklar)",
+      "narxi": "450 000 so'm",
+      "tarkibi": "OAK, qand, lipid profil, jigar, buyrak, siydik tahlili, EKG",
+      "tayyorgarlik": "Ertalab och qoringa, 12 soat ochlik.",
+      "muddat": "1-2 kun"
+    },
+    {
+      "nomi": "💎 Check-Up Asosiy (ayollar)",
+      "narxi": "480 000 so'm",
+      "tarkibi": "OAK, qand, lipid profil, jigar, buyrak, siydik, gormonlar, UZI",
+      "tayyorgarlik": "Ertalab och qoringa, 12 soat ochlik.",
+      "muddat": "2-3 kun"
+    },
+    {
+      "nomi": "🏥 Qalqonsimon bez tekshiruvi",
+      "narxi": "280 000 so'm",
+      "tarkibi": "TTG, T3, T4 erkin, Anti-TPO, qalqonsimon bez UZI",
+      "tayyorgarlik": "Ertalab och qoringa topshiriladi.",
+      "muddat": "2 kun"
+    },
+    {
+      "nomi": "🤰 Homiladorlik paketi",
+      "narxi": "650 000 so'm",
+      "tarkibi": "OAK, qon guruhi, TORCH, gepatit B/C, OIV, siydik, UZI",
+      "tayyorgarlik": "Ertalab och qoringa topshiriladi.",
+      "muddat": "3-5 kun"
+    },
+    {
+      "nomi": "❤️ Yurak-qon tomir tekshiruvi",
+      "narxi": "380 000 so'm",
+      "tarkibi": "Lipid profil, qand, koagulogramma, CRP, yurak UZI, EKG",
+      "tayyorgarlik": "Ertalab och qoringa, 12 soat ochlik.",
+      "muddat": "1-2 kun"
+    }
+  ]
+}
