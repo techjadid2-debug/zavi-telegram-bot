@@ -1,0 +1,22 @@
+[Unit]
+Description=Zavi Sentinel-2 private pilot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/zavi-agro/agrar
+ExecStart=/usr/bin/python3 /opt/zavi-agro/agrar/serve.py --port 8084
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=15
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
